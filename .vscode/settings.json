@@ -1,0 +1,11 @@
+{
+  "python-envs.pythonProjects": [],
+  "editor.defaultFormatter": "charliermarsh.ruff",
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "always",
+    "source.organizeImports.ruff": "always"
+  },
+  "files.exclude": {
+    "**/__pycache__": true
+  }
+}
